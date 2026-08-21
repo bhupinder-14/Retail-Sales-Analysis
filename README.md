@@ -99,6 +99,4 @@ Diwali-Sales-Analysis/
 
 ## Author
 
-**Amit Kumar**
-
-GitHub: https://github.com/ak04amit
+**Bhupinder Singh**
